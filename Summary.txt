@@ -1,0 +1,74 @@
+CUSTOMER CHURN ANALYSIS
+Project Overview
+
+This project analyzes customer churn behavior to identify factors contributing to customer attrition and provide actionable recommendations for improving customer retention.
+
+The analysis was performed using Python, Pandas, Matplotlib, and Seaborn.
+
+Business Problem
+
+Customer churn directly impacts company revenue and profitability. Understanding why customers leave enables businesses to improve customer satisfaction, increase retention, and reduce customer acquisition costs.
+
+Dataset Features Analyzed
+
+• Customer Churn Status
+• Gender
+• Senior Citizen Status
+• Contract Type
+• Tenure
+• Technical Support
+
+Key Findings
+1. Significant Customer Churn Exists
+
+A notable percentage of customers have discontinued the service, indicating a need for retention-focused strategies.
+
+2. Gender Has Minimal Impact on Churn
+
+Churn patterns are relatively similar across genders, suggesting that customer behavior is driven more by service-related factors than demographic characteristics.
+
+3. Senior Citizens Are More Likely to Churn
+Senior customers exhibit higher churn rates and may require additional support, simplified services, and personalized engagement.
+
+4. Early-Tenure Customers Churn More Frequently
+Most customer losses occur during the initial stages of the customer lifecycle, indicating challenges in customer onboarding and early engagement.
+
+5. Month-to-Month Contracts Have Higher Churn Rates
+Customers with short-term contracts are significantly more likely to leave compared to customers enrolled in long-term agreements.
+
+6. Technical Support Improves Customer Retention
+Customers utilizing technical support services tend to remain with the company longer, highlighting the importance of customer assistance programs.
+
+
+Business Recommendations
+Improve Customer Onboarding
+
+Implement welcome programs and onboarding support to improve the experience of new customers and reduce early churn.
+
+Promote Long-Term Contracts.
+
+Encourage customers to switch from month-to-month plans to annual or multi-year contracts through discounts and loyalty benefits.
+
+Strengthen Technical Support Services.
+
+Provide faster issue resolution, proactive assistance, and improved customer service experiences.
+
+Develop Retention Programs for Senior Citizens.
+
+Offer personalized support, simplified communication channels, and dedicated customer care services.
+
+Monitor High-Risk Customers.
+
+Identify customers with low tenure and month-to-month contracts and target them with retention campaigns before they leave.
+
+Tools Used
+
+• Python
+• Pandas
+• NumPy
+• Matplotlib
+• Seaborn
+
+Project Outcome
+
+This analysis identified key customer segments with a higher likelihood of churning and provided actionable recommendations to improve customer retention. By focusing on onboarding, contract optimization, customer support, and targeted retention strategies, the company can reduce churn, improve customer satisfaction, and increase long-term revenue.
