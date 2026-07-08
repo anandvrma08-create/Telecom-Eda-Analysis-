@@ -71,4 +71,7 @@ Tools Used
 
 Project Outcome
 
-This analysis identified key customer segments with a higher likelihood of churning and provided actionable recommendations to improve customer retention. By focusing on onboarding, contract optimization, customer support, and targeted retention strategies, the company can reduce churn, improve customer satisfaction, and increase long-term revenue.
+This analysis identified key customer segments with a higher likelihood of churning and provided actionable 
+recommendations to improve customer retention. By focusing on onboarding, contract optimization, customer support, 
+and targeted retention strategies, the company can reduce churn, improve customer satisfaction,
+and increase long-term revenue.
